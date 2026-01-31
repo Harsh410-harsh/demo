@@ -1,2 +1,2 @@
 # demo
-this is a demo for git &amp; github for fresher
+this is a demo for git &amp; github for fresher.
